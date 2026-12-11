@@ -1,16 +1,24 @@
-## Hi there 👋
+# Shantanu Srivastava
 
-<!--
-**sriraj8/sriraj8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at the intersection of business, technology and product development. My background spans entrepreneurship, enterprise SaaS, AI implementation and business transformation.
 
-Here are some ideas to get you started:
+I'm interested in understanding ambiguous problems, designing practical solutions, and turning ideas into systems that can be tested and improved. This profile brings together independent product and technology experiments, including work developed with AI-assisted tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+| Project | What it explores |
+| --- | --- |
+| [Mind of Shantanu Studio](https://github.com/sriraj8/mind-of-shantanu-studio) | Browser-based visual storytelling, reusable scene renderers and experiments with motion, typography and audio. [Project walkthrough](https://github.com/sriraj8/mind-of-shantanu-studio/blob/main/docs/portfolio-overview.md) |
+
+## Areas of interest
+
+- Enterprise AI and SaaS implementation
+- Business systems, process automation and transformation
+- Product discovery, design and experimentation
+- Creative technology and intellectual exploration
+
+My professional focus is on defining problems, shaping solutions and driving implementation. These repositories document experiments and implementation choices, not claims of production maturity, commercial outcomes or exclusively manual software engineering.
+
+## Beyond the repositories
+
+I also explore philosophy, human behaviour and technology through independent research and creative work.
